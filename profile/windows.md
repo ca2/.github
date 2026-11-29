@@ -32,7 +32,20 @@ ca2 platform uses variable names that may have Unicode characters in it. In orde
    
 You may need to manually rename the .txt extension from .reg.txt to .reg (Windows File Explorer may be configured to hide known file extensions like .txt. You may at *File Explorer Options* > *View tab*, uncheck the option: "Hide extensions for known file types". One of check boxes of Developer Options in Apply buttons would enable this option).
 
-### Clone "windows-simple" solution: a solution with a couple of "simple" applications
+### Clone "windows-tool" repository: a repository with helper tools used for building
+Clone "windows-tool" which contains helper tools for building and maintaining the source.
+
+At Git Bash
+```bash
+cd
+mkdir code
+cd code
+mkdir operating_system
+cd operating_system
+git clone https://github.com/ca2/windows-tool $HOME/code/operating_system/tool --recurse-submodules
+```
+
+### Clone "windows-simple" repository: a repository with a couple of "simple" applications
 Suggested name of folder is windows-simple/windows-simple.
 
 At Git bash.
