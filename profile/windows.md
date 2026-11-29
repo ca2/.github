@@ -64,7 +64,7 @@ At Visual Studio Installer, select `Desktop Development with C++`
   
 * Open `%USERPROFILE%\code\windows-simple\windows-simple\solution-windows\simple.sln` project.
 
-### Set "shared_app_simple_drawing" as Startup Project
+### Set "_app_simple_drawing" as Startup Project
 
 * Right click the project "_app_simple_drawing" at "Solution Explorer" and click option "Set as Startup Project"
 * Click the play button to Run the _app_simple_drawing project
