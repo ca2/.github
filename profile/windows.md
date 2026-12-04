@@ -34,7 +34,9 @@ You may need to manually rename the .txt extension from .reg.txt to .reg (Window
 
 ### Long path support
 At Git Bash
+```bash
 git config --global core.longpaths true
+```
 
 ### Clone "windows-tool" repository: a repository with helper tools used for building
 Clone "windows-tool" which contains helper tools for building and maintaining the source.
